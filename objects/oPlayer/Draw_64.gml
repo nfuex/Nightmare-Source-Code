@@ -1,0 +1,1 @@
+draw_sprite(dark, 1, 0, 0)

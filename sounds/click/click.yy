@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"click",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":4,
+  "conversionMode":1,
+  "duration":0.68,
+  "exportDir":"",
+  "name":"click",
+  "parent":{
+    "name":"gameJam",
+    "path":"gameJam.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"click.ogg",
+  "volume":0.22,
+}
